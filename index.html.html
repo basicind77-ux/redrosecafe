@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Red Rose Cafe – Menu</title>
+<meta name="claude:search" content="Digital menu for Red Rose Cafe with two tabs, Snacks and Drinks, listing each item and its price in rupees. Dark green and gold look with a pay-first, self-service reminder. Opened by scanning a QR code on the cafe table or counter.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Cormorant+Garamond:ital,wght@1,600&family=Jost:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#0F2A1D;--ink:#F3ECD6;--gold:#E8CC7A;--line:#B79C4B;--dot:#6E7F56;--panel:#16372A;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F2A1D;--ink:#F3ECD6;--gold:#E8CC7A;--line:#B79C4B;--dot:#6E7F56;--panel:#16372A}}
+:root[data-theme="dark"]{--bg:#0F2A1D;--ink:#F3ECD6;--gold:#E8CC7A;--line:#B79C4B;--dot:#6E7F56;--panel:#16372A}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px Jost,system-ui,sans-serif}
+main{max-width:560px;margin:0 auto;padding:28px 20px 40px}
+header{text-align:center}
+h1{margin:10px 0 0;font:700 34px 'Playfair Display',Georgia,serif;letter-spacing:2px}
+.sub{font:500 13px Jost,sans-serif;letter-spacing:7px;color:var(--gold);margin-top:8px;padding-left:7px}
+.note{margin:20px 0 6px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;text-align:center;font:600 13px Jost,sans-serif;letter-spacing:3px;color:var(--gold);text-transform:uppercase}
+nav{display:flex;gap:10px;margin:18px 0 6px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:8px 0;z-index:2}
+nav a{flex:1;text-align:center;padding:12px 0;border:1px solid var(--line);border-radius:99px;color:var(--ink);text-decoration:none;font:600 15px Jost,sans-serif;letter-spacing:3px;text-transform:uppercase}
+nav a.on{background:var(--gold);color:#0F2A1D;border-color:var(--gold)}
+.view{display:none}.view.on{display:block}
+h2{font:italic 600 28px 'Cormorant Garamond',Georgia,serif;color:var(--gold);margin:26px 0 4px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.row{display:flex;align-items:baseline;gap:8px;padding:11px 0}
+.nm{font-weight:500}
+.row i{flex:1;min-width:12px;border-bottom:2px dotted var(--dot);transform:translateY(-4px)}
+.pr{font-weight:600;color:var(--gold);white-space:nowrap}
+footer{text-align:center;margin-top:36px;font:italic 600 22px 'Cormorant Garamond',Georgia,serif;color:var(--gold)}
+</style>
+</head>
+<body>
+<main>
+<header><div class="sub">WELCOME TO</div><h1>RED ROSE CAFE</h1></header>
+<div class="note">Pay first · Self service</div>
+<nav><a href="#snacks" id="t-snacks">Snacks</a><a href="#drinks" id="t-drinks">Drinks</a></nav>
+<section id="v-snacks" class="view"><h2>Momo</h2><div class="row"><span class="nm">Veg Momo</span><i></i><span class="pr">Rs. 80</span></div><div class="row"><span class="nm">Chicken Momo</span><i></i><span class="pr">Rs. 120</span></div><h2>Noodles</h2><div class="row"><span class="nm">Anda Chowmein</span><i></i><span class="pr">Rs. 100</span></div><div class="row"><span class="nm">Anda Chau Chau</span><i></i><span class="pr">Rs. 100</span></div><div class="row"><span class="nm">Fry Chau Chau</span><i></i><span class="pr">Rs. 60</span></div><h2>Egg Corner</h2><div class="row"><span class="nm">Bread Omelette</span><i></i><span class="pr">Rs. 120</span></div><h2>Chiura &amp; Pakoda</h2><div class="row"><span class="nm">Chana Chiura</span><i></i><span class="pr">Rs. 60</span></div><div class="row"><span class="nm">Masu Chiura</span><i></i><span class="pr">Rs. 120</span></div><div class="row"><span class="nm">Chicken Pakoda</span><i></i><span class="pr">Rs. 200</span></div><h2>Specials &amp; Fast Food</h2><div class="row"><span class="nm">Chicken Chilli</span><i></i><span class="pr">Rs. 350</span></div><div class="row"><span class="nm">Pizza</span><i></i><span class="pr">Rs. 350</span></div><div class="row"><span class="nm">Chicken Pizza</span><i></i><span class="pr">Rs. 450</span></div><div class="row"><span class="nm">Burger</span><i></i><span class="pr">Rs. 150</span></div><div class="row"><span class="nm">Chicken Burger</span><i></i><span class="pr">Rs. 200</span></div></section>
+<section id="v-drinks" class="view"><h2>Tea &amp; Coffee</h2><div class="row"><span class="nm">Chiya (Milk Tea)</span><i></i><span class="pr">Rs. 30</span></div><div class="row"><span class="nm">Lemon Tea</span><i></i><span class="pr">Rs. 20</span></div><div class="row"><span class="nm">Coffee</span><i></i><span class="pr">Rs. 100</span></div><div class="row"><span class="nm">Black Coffee</span><i></i><span class="pr">Rs. 50</span></div><h2>Lemon Specials</h2><div class="row"><span class="nm">Hot Lemon</span><i></i><span class="pr">Rs. 50</span></div><div class="row"><span class="nm">Cold Lemon</span><i></i><span class="pr">Rs. 50</span></div><div class="row"><span class="nm">Hot Lemon with Honey</span><i></i><span class="pr">Rs. 80</span></div><h2>Cold Drinks</h2><div class="row"><span class="nm">Coke / Fanta / Sprite</span><i></i><span class="pr">Rs. 60</span></div><div class="row"><span class="nm">Red Bull / Xtreme</span><i></i><span class="pr">Rs. 150</span></div></section>
+<footer>Thank you for visiting Red Rose Cafe</footer>
+</main>
+<script>
+function show(){var h=(location.hash||"#snacks").slice(1);if(h!=="drinks")h="snacks";["snacks","drinks"].forEach(function(k){document.getElementById("v-"+k).classList.toggle("on",k===h);document.getElementById("t-"+k).classList.toggle("on",k===h)});window.scrollTo(0,0)}
+window.addEventListener("hashchange",show);show();
+</script>
+</body>
+</html>
